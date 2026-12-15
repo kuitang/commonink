@@ -1,5 +1,5 @@
 # Build stage
-FROM golang:1.26.11-trixie AS builder
+FROM golang:1.26.12-trixie AS builder
 
 RUN apt-get update && apt-get upgrade -y && apt-get install -y --no-install-recommends \
     gcc libc6-dev libssl-dev && rm -rf /var/lib/apt/lists/*
